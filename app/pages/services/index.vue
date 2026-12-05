@@ -17,7 +17,6 @@
     <services-industries-grid-big
       v-if="services"
       :title="services.meta.industries.title"
-      :description="services.meta.industries.description"
       :items="services.meta.industries.items"
     />
 </template>
@@ -49,6 +48,7 @@ interface IndexPage {
         title: string
         key: string
         description: string
+        moments?: string[]
       }>
     }
   }

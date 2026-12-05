@@ -42,20 +42,26 @@ industries:
   items: 
     - title: Gesellschaft
       key: company
+      moments: [Verbindet, Bewegt, Gestaltet, Inspiriert]
       description: "Wir beobachten gesellschaftliche und politische Entwicklungen und stimmen Massnahmen auf die neuen Anforderungen Ihrer Stakeholder ab."
     - title: Lebensraum
       key: habitat
+      moments: [Balance, Erholung, Perspektiven, Begegnung]
       description: "Wir sind begeistert von smarten Einzugsgebieten und entwickeln Konzepte für grüne, intelligente und lebenswerte Gemeinden und Städte."
     - title: Mobilität
       key: mobility
+      moments: [Ermöglicht, Befreit, Integriert, Beschleunigt]
       description: "Gemeinsam mit unseren Kunden arbeiten wir an der Elektrifizierung der Mobilität und entwickeln Kampagnen für die ökologische Transformation."
     - title: Digitalisierung
       key: digitization
+      moments: [Vernetzt, Informiert, Vereinfacht, Ermöglicht]
       description: "Wir begleiten unsere Kunden durch den digitalen Wandel und unterstützen Veränderungsprozesse mit integrativen Strategien und Massnahmen."
     - title: Energie
       key: energy
+      moments: [Wärme, Leistung, Fortschritt, Sicherheit]
       description: "Wir begleiten nachhaltige Energiesysteme und Energieverbünde  von der Planung bis zur Inbetriebnahme und richten die Kommunikation auf die Bedürfnisse von Gemeinden, Immobilienbesitzern und Anwohnern aus."
     - title: Finanzen
       key: finance
+      moments: [Handel, Wachstum, Wohlstand, Unabhängigkeit]
       description: "Wir arbeiten seit Jahren für Unternehmen in den Bereichen Fintech, Mobile Banking und Payment und wissen, wie man komplexe Finanzthemen einfach und verständlich vermittelt."
 ---

@@ -42,20 +42,26 @@ industries:
   items: 
     - title: Society
       key: company
+      moments: [Connects, Moves, Shapes, Inspires]
       description: "We observe social and political developments and align measures with the new requirements of your stakeholders."
     - title: Habitat
       key: habitat
+      moments: [Balance, Renewal, Perspectives, Encounters]
       description: "We are passionate about smart catchment areas and develop concepts for green, intelligent and liveable communities and cities."
     - title: Mobility
       key: mobility
+      moments: [Enables, Liberates, Integrates, Accelerates]
       description: "Together with our clients we work on the electrification of mobility and develop campaigns for the ecological transformation."
     - title: Digitalisation
       key: digitization
+      moments: [Connected, Informed, Simplified, Empowered]
       description: "We accompany our clients through digital transformation and support change processes with integrative strategies and measures."
     - title: Energy
       key: energy
+      moments: [Warmth, Performance, Progress, Security]
       description: "We accompany sustainable energy systems and energy networks from planning to commissioning and align communication with the needs of municipalities, property owners and residents."
     - title: Finance
       key: finance
+      moments: [Trade, Growth, Prosperity, Independence]
       description: "We have worked for years for companies in fintech, mobile banking and payment, and we know how to convey complex financial topics simply and clearly."
 ---

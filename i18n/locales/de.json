@@ -1,6 +1,11 @@
 {
     "hello": "moin moin",
     "nav": {
+        "home": "Startseite",
+        "menu": "Menü",
+        "closeMenu": "Menü schliessen",
+        "toggleServices": "Services-Menü umschalten",
+        "switchLanguage": "Sprache zu {language} wechseln",
         "services": {
             "main": "Services",
             "corporate": "Corporate",
@@ -11,18 +16,72 @@
         "about": "About"
     },
     "footer": {
+        "copyright": "© {year} CoRelation GmbH",
         "imprint": "Impressum",
         "privacy": "Datenschutz",
         "contact": "Kontakt und Support"
     },
     "reference": {
+        "clients": {
+            "energie360": "Energie 360°",
+            "nexi": "Nexi",
+            "spross": "Spross Gartenbau",
+            "six": "Six Interbank Clearing",
+            "microsoft": "Microsoft"
+        },
+        "logos": {
+            "energie360": "Energie 360°",
+            "nexi": "nexi",
+            "spross": "Spross",
+            "six": "SIX",
+            "payment-standards": "Payment Standards CH",
+            "viseca": "VISECA",
+            "swisscom": "Swisscom",
+            "local": "local.ch",
+            "pf": "Pro Familia Schweiz",
+            "microsoft": "Microsoft",
+            "ecolite": "Ecolite AG",
+            "kanadevia-inova": "Kanadevia INOVA",
+            "immunitas": "Corona Immunitas"
+        },
         "title": "Referenzen",
         "more": "Zur Referenz"
     },
     "common": {
+        "moreAbout": "{title} – mehr erfahren",
+        "close": "Schliessen",
+        "email": "E-Mail",
+        "phone": "Telefon",
+        "emailLabel": "E-Mail:",
+        "phoneLabel": "Telefon:",
+        "portrait": "Foto von {name}",
+        "logo": "CoRelation Logo",
+        "introLogo": "CoRelation Intro-Logo",
+        "brand": "Corelation",
         "competence": "Kompetenz",
         "projects": "Projekte",
         "more": "Mehr erfahren"
+    },
+    "media": {
+        "aiImages": "Bilder KI-generiert",
+        "aiVideos": "Videos mit künstlicher Intelligenz generiert",
+        "previous": "Vorheriges Bild",
+        "next": "Nächstes Bild",
+        "openLink": "Link öffnen",
+        "link": "Link",
+        "goToSlide": "Zu Bild {number}",
+        "viewItem": "{label} {number} anzeigen",
+        "thumbnail": "Vorschaubild {number}",
+        "image": "Bild",
+        "video": "VIDEO",
+        "projectImages": "Projektbilder"
+    },
+    "services": {
+        "cards": "Service-Karten",
+        "previousCard": "Vorherige Karte",
+        "nextCard": "Nächste Karte",
+        "showDescription": "{title}: Beschreibung anzeigen",
+        "closeDescription": "{title}: Beschreibung schliessen"
     },
     "projects": {
         "back": "Zurück zu allen Projekten"
